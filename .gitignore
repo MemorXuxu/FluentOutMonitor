@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Conda virtual environment
+.conda/
+
+# PyInstaller
+build/
+dist/
+
+# Release binaries (use GitHub Releases)
+release/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
